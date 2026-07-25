@@ -1,0 +1,26 @@
+body{
+    font-family: Arial;
+    margin:20px;
+    background:white;
+    color:black;
+}
+
+input,select,button{
+    margin:5px;
+    padding:8px;
+}
+
+.task{
+    border:1px solid black;
+    padding:10px;
+    margin-top:10px;
+}
+
+.completed{
+    background:lightgreen;
+}
+
+.dark{
+    background:#222;
+    color:white;
+}

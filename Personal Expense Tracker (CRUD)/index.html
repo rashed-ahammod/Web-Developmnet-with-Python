@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Expense Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Personal Expense Tracker</h1>
+
+<form id="expenseForm">
+
+<input
+type="text"
+id="title"
+placeholder="Expense Title"
+required>
+
+<input
+type="number"
+id="amount"
+placeholder="Amount (BDT)"
+required>
+
+<select id="category" required>
+
+<option value="">Category</option>
+
+<option>Food</option>
+<option>Transport</option>
+<option>Shopping</option>
+<option>Bills</option>
+<option>Entertainment</option>
+<option>Others</option>
+
+</select>
+
+<input
+type="date"
+id="date"
+required>
+
+<select id="payment" required>
+
+<option value="">Payment Method</option>
+
+<option>Cash</option>
+<option>bKash</option>
+<option>Nagad</option>
+<option>Card</option>
+
+</select>
+
+<div class="buttons">
+
+<button type="submit" id="submitBtn">
+Add Expense
+</button>
+
+<button
+type="button"
+id="resetBtn">
+Reset
+</button>
+
+</div>
+
+</form>
+
+<h2>Summary</h2>
+
+<div class="summary">
+
+<div>Total Expense<br><span id="totalExpense">0</span></div>
+
+<div>Total Transactions<br><span id="transactions">0</span></div>
+
+<div>Highest Expense<br><span id="highest">0</span></div>
+
+<div>Lowest Expense<br><span id="lowest">0</span></div>
+
+<div>Average Expense<br><span id="average">0</span></div>
+
+</div>
+
+<div class="tableButtons">
+
+<button id="exportBtn">
+Export CSV
+</button>
+
+<button id="clearBtn">
+Clear All
+</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Title</th>
+<th>Amount</th>
+<th>Category</th>
+<th>Date</th>
+<th>Payment</th>
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="expenseTable">
+
+</tbody>
+
+</table>
+
+<h2>Expense by Category</h2>
+
+<canvas id="expenseChart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

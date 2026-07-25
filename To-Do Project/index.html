@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Student Task Manager</h1>
+
+    <div id="time"></div>
+
+    <h2>Add Task</h2>
+
+    <input type="text" id="title" placeholder="Task Name">
+
+    <input type="text" id="subject" placeholder="Subject">
+
+    <select id="priority">
+        <option>High</option>
+        <option>Medium</option>
+        <option>Low</option>
+    </select>
+
+    <button onclick="addTask()">Add Task</button>
+
+    <hr>
+
+    <button onclick="showTasks('all')">All</button>
+    <button onclick="showTasks('completed')">Completed</button>
+    <button onclick="showTasks('pending')">Pending</button>
+
+    <button onclick="darkMode()">Dark Mode</button>
+
+    <h3 id="counter"></h3>
+
+    <div id="taskList"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
